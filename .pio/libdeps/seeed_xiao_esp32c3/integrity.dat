@@ -1,0 +1,4 @@
+me-no-dev/AsyncTCP @ ^1.1.1
+fastled/FastLED @ ^3.6.0
+me-no-dev/ESP Async WebServer @ ^1.2.4
+vintlabs/FauxmoESP @ ^3.4.0

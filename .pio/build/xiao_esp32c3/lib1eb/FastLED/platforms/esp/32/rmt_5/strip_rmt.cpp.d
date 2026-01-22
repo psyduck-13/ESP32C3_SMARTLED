@@ -1,0 +1,19 @@
+.pio/build/xiao_esp32c3/lib1eb/FastLED/platforms/esp/32/rmt_5/strip_rmt.cpp.o: \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/esp/32/rmt_5/strip_rmt.cpp \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/fl/stdint.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/third_party/espressif/led_strip/src/enabled.h \
+ C:/Users/prate/.platformio/packages/framework-arduinoespressif32-libs/esp32c3/qio_qspi/include/sdkconfig.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/esp/esp_version.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/fl/has_include.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/esp/32/rmt_5/strip_rmt.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/fl/int.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/int.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/arm/is_arm.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/esp/int.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/fl/namespace.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/third_party/espressif/led_strip/src/led_strip.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/third_party/espressif/led_strip/src/led_strip_rmt.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/third_party/espressif/led_strip/src/led_strip_types.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/third_party/espressif/led_strip/src/led_strip_spi.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/platforms/esp/32/esp_log_control.h \
+ .pio/libdeps/xiao_esp32c3/FastLED/src/fl/sketch_macros.h
